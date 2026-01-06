@@ -1,0 +1,12 @@
+# Backend
+backend/target/
+
+# Frontend
+frontend/node_modules/
+
+# Env files
+frontend/.env
+
+# OS
+.DS_Store
+Thumbs.db
